@@ -1,4 +1,6 @@
-> Current application is Rakshak code46. This document retains the network-core methodology; use the root component index and Rakshak guide for SMS/URL setup, current controls and the empty public-feed policy.
+> Current application is Rakshak code53; the network weights described below are unchanged. This document retains the network-core methodology; use the root component index and Rakshak guide for SMS/URL setup, current controls and the empty public-feed policy.
+
+**Network false-alarm limitation (29 November 2026):** normal reset/retry traffic can be flagged. The training audit found an attack-heavy reset subgroup and an extractor counterexample where different initiation sequences produce identical 147 inputs. Positive-gate routing can retain the warning despite a Benign diagnosis. Read the [measured findings and limits](../../docs/NETWORK_FALSE_ALARM_LIMITATIONS.md); this has not been fixed or deployed as a new model.
 
 # Current shipped detector — code 40
 

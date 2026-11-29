@@ -1,5 +1,7 @@
 # Rakshak
 
+**Network false-alarm limitation (29 November 2026):** normal reset/retry traffic can be flagged. The training audit found an attack-heavy reset subgroup and an extractor counterexample where different initiation sequences produce identical 147 inputs. Positive-gate routing can retain the warning despite a Benign diagnosis. Read the [measured findings and limits](docs/NETWORK_FALSE_ALARM_LIMITATIONS.md); this has not been fixed or deployed as a new model.
+
 [![Reproducibility checks](https://github.com/vishwajeet-singh-bhati/rakshak/actions/workflows/checks.yml/badge.svg)](https://github.com/vishwajeet-singh-bhati/rakshak/actions/workflows/checks.yml)
 
 An Android research app for **network intrusion, SMS scams and phishing links**, with immediate factual warnings and checked local Llama guidance. Current source: **0.18.0-passive-notices / code53**. This is a development/submission draft, not a claim of complete protection or final mentor approval.

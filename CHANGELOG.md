@@ -1,5 +1,11 @@
 # Changelog
 
+## Network false-alarm limitations - 29 November 2026
+
+- Document measured reset-pattern label imbalance, missing phone-reset training coverage, identical-input handshake counterexample and positive-gate warning routing.
+- Link the limitation from the main README, status, model card, pipeline and dated report index. Preserve uncertainty about individual real connections; no new accuracy claim or model/policy change.
+- Publish aggregate documentation only; keep phone logs, addresses and retraining artifacts private.
+
 ## Reproducibility repair and manual test guide - 26 November 2026
 
 Fixed the isolated notification-contract compilation failure without changing the production app or detector models. Hosted Android/Python checks passed on main `0d10f96` and PR2 `59de1b8`; details: [CI repair record](reproducibility/CI_REPAIR_20261126.json). Added the complete [manual network testing procedure](docs/NETWORK_TEST_PROCEDURE.md), the historical PowerShell command sheet and an optional strict sequential runner. Local checks: full Android build, 21 pytest checks, 4 metric tests and all three preview plans. No phone attack, installation, model change or historical-result replacement was performed.
